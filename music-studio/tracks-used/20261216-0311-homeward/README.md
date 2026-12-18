@@ -10,7 +10,7 @@
 
 ## ⬇️ 음원 다운로드 (ID3 태그 포함 MP3)
 
-👉 **[MP3 파일 바로 다운로드](https://raw.githubusercontent.com/manggokka/mangokka/main/music-studio/tracks/20261216-0311-homeward/20261216-0311-homeward.mp3)**
+👉 **[MP3 파일 바로 다운로드](https://raw.githubusercontent.com/manggokka/mangokka/main/music-studio/tracks-used/20261216-0311-homeward/20261216-0311-homeward.mp3)**
 
 ---
 
