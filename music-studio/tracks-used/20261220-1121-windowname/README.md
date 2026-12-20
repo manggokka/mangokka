@@ -10,7 +10,7 @@
 
 ## ⬇️ 음원 다운로드 (ID3 태그 포함 MP3)
 
-👉 **[MP3 파일 바로 다운로드](https://raw.githubusercontent.com/manggokka/mangokka/main/music-studio/tracks/20261220-1121-windowname/20261220-1121-windowname.mp3)**
+👉 **[MP3 파일 바로 다운로드](https://raw.githubusercontent.com/manggokka/mangokka/main/music-studio/tracks-used/20261220-1121-windowname/20261220-1121-windowname.mp3)**
 
 ---
 
